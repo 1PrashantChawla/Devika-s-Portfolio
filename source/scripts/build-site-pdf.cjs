@@ -17,7 +17,7 @@ const W = 1280, H = Math.round(1280 * 297 / 210); // A4 proportions at desktop w
     header{position:absolute!important;background:transparent!important;border:0!important}
     #home{min-height:${H}px!important}
     main > section{padding-top:56px!important;padding-bottom:56px!important}
-    #work, form, #performances .grid > div:nth-child(4), #journey .mt-16, a[aria-label="Back to top"], #cv a[href="#/cv"], header ul, .lg\\:hidden{display:none!important}
+    #work, form, iframe, #performances .grid > div:nth-child(4), #journey .mt-16, a[aria-label="Back to top"], #cv a[href="#/cv"], header ul, .lg\\:hidden{display:none!important}
     #contact .grid{grid-template-columns:1fr!important}
     article, li, .glass, figure, #skills .grid > div, #certificates .grid > div, #performances .grid > div, #teaching .grid > div, h2, .eyebrow{break-inside:avoid}
     h2{break-after:avoid}

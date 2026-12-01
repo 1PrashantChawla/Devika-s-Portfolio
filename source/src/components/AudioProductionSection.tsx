@@ -1,7 +1,7 @@
 import { useState } from "react";
 import { AnimatePresence, motion } from "framer-motion";
-import { SlidersHorizontal, Scissors, Speaker, ArrowUpRight, Images, Headphones, CircleDot } from "lucide-react";
-import { projects, audioTracks } from "../data/portfolio";
+import { SlidersHorizontal, Scissors, Speaker, ArrowUpRight, Images, Headphones, CircleDot, Play, Mic, ExternalLink } from "lucide-react";
+import { projects, audioTracks, studioSetup } from "../data/portfolio";
 import { Reveal, SectionHeading, useModals, DraftChip, Waveform } from "./ui";
 import AudioPlayer from "./AudioPlayer";
 
@@ -78,6 +78,46 @@ export default function AudioProductionSection() {
               </motion.div>
             </AnimatePresence>
           </div>
+        </Reveal>
+
+        {/* studio setup — Instagram reel */}
+        <Reveal delay={0.05} className="mt-14">
+          <article id="studio-setup" className="gradient-border overflow-hidden rounded-3xl bg-gradient-to-br from-wine to-burgundy/60">
+            <div className="grid lg:grid-cols-[minmax(0,380px)_1fr]">
+              <div className="relative bg-black p-4 sm:p-6">
+                <div className="relative mx-auto aspect-[9/16] w-full max-w-[340px] overflow-hidden rounded-2xl bg-gradient-to-br from-accent via-burgundy to-ink">
+                  <a href={studioSetup.reelUrl} target="_blank" rel="noreferrer" className="absolute inset-0 flex flex-col items-center justify-center gap-3 text-center">
+                    <span className="grid h-16 w-16 place-items-center rounded-full bg-white/15 backdrop-blur"><Play size={26} className="ml-1" fill="currentColor" /></span>
+                    <span className="px-6 font-display text-lg font-bold leading-tight">{studioSetup.title}</span>
+                    <span className="text-xs text-white/80">Watch the reel on Instagram · {studioSetup.handle}</span>
+                  </a>
+                  <iframe src={studioSetup.embed} title="Home studio recording setup — Instagram reel" loading="lazy" allowFullScreen className="studio-embed absolute inset-0 h-full w-full border-0 bg-white" />
+                </div>
+              </div>
+              <div className="p-6 sm:p-9">
+                <span className="flex items-center gap-2 text-xs font-semibold uppercase tracking-[0.2em] text-rose"><Mic size={14} /> Studio setup</span>
+                <h3 className="mt-3 font-display text-3xl font-bold leading-tight">Home Studio <span className="font-serif italic text-rose">Recording Setup</span></h3>
+                <p className="mt-4 leading-relaxed text-muted">{studioSetup.intro}</p>
+                <h4 className="mt-6 text-xs font-semibold uppercase tracking-wider text-muted">Signal chain</h4>
+                <ol className="mt-3 flex flex-wrap items-center gap-2 text-xs">
+                  {studioSetup.chain.map((s, i, arr) => (
+                    <li key={s} className="flex items-center gap-2"><span className="rounded-md border border-white/10 bg-black/30 px-2.5 py-1.5">{s}</span>{i < arr.length - 1 && <span className="text-accent">→</span>}</li>
+                  ))}
+                </ol>
+                <ul className="mt-6 grid gap-3 sm:grid-cols-2">
+                  {studioSetup.gear.map((g) => (
+                    <li key={g.role} className="rounded-xl border border-white/10 bg-black/20 p-3">
+                      <span className="text-[10px] font-semibold uppercase tracking-wider text-rose">{g.role}</span>
+                      <p className="mt-0.5 text-sm font-semibold">{g.item}</p>
+                      <p className="mt-1 text-xs leading-relaxed text-muted">{g.note}</p>
+                    </li>
+                  ))}
+                </ul>
+                <p className="mt-6 text-sm leading-relaxed text-white/80">{studioSetup.explainer}</p>
+                <a href={studioSetup.reelUrl} target="_blank" rel="noreferrer" className="btn-ghost mt-6"><ExternalLink size={16} /> Open on Instagram</a>
+              </div>
+            </div>
+          </article>
         </Reveal>
 
         {/* featured: Yog Nidra */}

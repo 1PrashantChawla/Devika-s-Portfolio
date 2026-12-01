@@ -136,7 +136,7 @@ export const profile = {
     location: "Mansarover Garden, Delhi",
     website: "https://devikabajaj.wix.com",
     linkedin: "",
-    instagram: "",
+    instagram: "https://www.instagram.com/devika.audio/",
     youtube: "https://www.youtube.com/@magicalstrings7478",
   },
   cvPdf: "./Devika-Bajaj-CV.pdf",
@@ -549,7 +549,7 @@ export const cv = {
   summary:
     "Music producer and guitarist with a background in classical, acoustic and electric guitar, and experience in recording, mixing, audio editing and music production. Interested in immersive audio and the connection between music, sound and storytelling; studies in psychology and music shape a research-led approach. Trinity College London Grade 3 Classical Guitar — Distinction (91/100). Published researcher on Indian and Western music as a cathartic tool (AAFT Journal, 2026).",
   musicalSkills: ["Classical, acoustic & electric guitar", "Fingerstyle guitar", "Ukulele", "Music theory teaching", "Band & ensemble performance", "Student event preparation"],
-  technicalSkills: ["Music production", "Recording", "Mixing", "Audio editing & processing", "Logic Pro", "Binaural / meditation audio", "Sound design (software synths)", "Live sound: mixers, wireless mics, PA"],
+  technicalSkills: ["Music production", "Recording", "Mixing", "Audio editing & processing", "Logic Pro", "Binaural / meditation audio", "Sound design (software synths)", "Live sound: mixers, wireless mics, PA", "Home studio recording (Focusrite Scarlett 2i2, Shure Beta 58A)"],
   education: [
     { title: "Bachelor of Performing Arts", org: "School of Music, AAFT, Noida", date: "2023 – 2027", note: "" },
     { title: "Class 12", org: "Bhatnagar International School", date: "2022 – 2023", note: "98.4%" },
@@ -716,3 +716,24 @@ export const soundcloudProfile = "https://soundcloud.com/devika-bajaj-97767670";
 /* Live website (GitHub Pages). Used for absolute links in the CV / PDFs. */
 export const siteUrl = "https://devikamusic.netlify.app/";
 export const abs = (p: string) => (/^https?:/.test(p) ? p : siteUrl + p.replace(/^\.\//, ""));
+
+/* ───────────────────────────── Studio setup (Instagram reel @devika.audio, 30 Nov 2026) ───────────────────────────── */
+export const studioSetup = {
+  title: "Home Studio Recording Setup",
+  reelUrl: "https://www.instagram.com/reel/DgXIed-CD5e/",
+  embed: "https://www.instagram.com/reel/DgXIed-CD5e/embed/",
+  handle: "@devika.audio",
+  intro:
+    "A compact home studio built to record, edit and produce audio to a professional standard. In this reel Devika walks through her own recording rig and how the signal travels from the microphone into Logic Pro.",
+  gear: [
+    { role: "Audio interface", item: "Focusrite Scarlett 2i2", note: "Mic preamps and the analog-to-digital converter (ADC) that turns the mic signal into digital audio for the DAW." },
+    { role: "Microphone", item: "Shure Beta 58A (dynamic)", note: "A rugged dynamic vocal mic with a tight pickup pattern that helps reject room noise — well suited to untreated home spaces." },
+    { role: "Computer", item: "Apple MacBook Air M5", note: "Runs the DAW for recording, editing and production." },
+    { role: "DAW", item: "Logic Pro X", note: "Recording, comping, editing and mixing." },
+    { role: "Headphones", item: "Audio-Technica ATH-M50x", note: "Closed-back studio monitors — no playback bleeds into the mic while tracking." },
+    { role: "Cables & stand", item: "XLR · USB-C · Hawk mic stand", note: "XLR from mic to interface, USB-C from interface to laptop." },
+  ],
+  chain: ["Shure Beta 58A", "XLR", "Scarlett 2i2 (ADC)", "USB-C", "MacBook · Logic Pro X", "ATH-M50x"],
+  explainer:
+    "The audio interface is the bridge between the analog world of microphones and instruments and the digital world of the computer. It converts the incoming analog signal into digital data so it can be recorded and processed in the DAW, and sends playback back out to the headphones — so a single person can run a smooth self-recording session.",
+};
